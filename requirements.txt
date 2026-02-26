@@ -1,0 +1,9 @@
+scikit-learn
+sentence-transformers
+nltk
+pandas
+numpy
+streamlit
+spacy
+torch
+pdfplumber

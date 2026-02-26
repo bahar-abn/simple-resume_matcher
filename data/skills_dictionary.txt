@@ -1,0 +1,11 @@
+python
+machine learning
+deep learning
+nlp
+sql
+pandas
+tensorflow
+pytorch
+data analysis
+power bi
+excel
